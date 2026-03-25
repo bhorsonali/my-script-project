@@ -1,0 +1,3 @@
+{"timestamp":63948939,"category":"bounce.tracking.protection","name":"purge_action","extra":{"site_host":"oidc.us-east-1.amazonaws.com","bounce_time":"1774353010","require_stateful_bounces":"false","is_dry_run":"true","success":"true","glean_timestamp":"1774414646911"}}
+{"timestamp":63948967,"category":"bounce.tracking.protection","name":"purge_action","extra":{"success":"true","glean_timestamp":"1774414646937","is_dry_run":"true","bounce_time":"1774353010","site_host":"view.awsapps.com","require_stateful_bounces":"false"}}
+{"timestamp":64180690,"category":"glean","name":"restarted","extra":{"glean.startup.date":"2026-03-25T13:28+05:30","glean_timestamp":"1774425519490"},"execution_counter":1}

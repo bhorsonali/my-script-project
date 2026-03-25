@@ -1,0 +1,410 @@
+1774350850827	FirefoxAccounts	TRACE	initializing new storage manager
+1774350850827	FirefoxAccounts	TRACE	starting fetch of json user data
+1774350850868	FirefoxAccounts	TRACE	initializing of new storage manager done
+1774350852695	FirefoxAccounts	DEBUG	FxAccountsWebChannel registered: account_updates with origin https://accounts.firefox.com
+1774350856147	Sync.RemoteTabs	DEBUG	Sync isn't yet ready; assuming tab engine is enabled
+1774350856161	Sync.Status	INFO	Resetting Status.
+1774350856161	Sync.Status	DEBUG	Status.service: undefined => success.status_ok
+1774350856161	Sync.SyncScheduler	TRACE	Setting SyncScheduler policy values to defaults.
+1774350856161	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1774350856162	Sync.Status	DEBUG	Status.login: success.login => error.login.reason.no_username
+1774350856162	Sync.Status	DEBUG	Status.service: success.status_ok => service.client_not_configured
+1774350856162	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774350856162	Sync.Service	INFO	Loading Weave 1.149.0
+1774350856162	Sync.Engine.Clients	DEBUG	Engine constructed
+1774350856163	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1774350856163	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1774350856163	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774350856163	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774350856163	Sync.RemoteTabs	INFO	Sync client is not configured, so not attempting a tab sync
+1774350856163	Sync.RemoteTabs	INFO	Generating tab list with filter
+1774350856163	Sync.RemoteTabs	DEBUG	Sync isn't yet ready, so returning an empty tab list
+1774350856165	Sync.Engine.Addons	DEBUG	Engine constructed
+1774350856191	Sync.Engine.Addons	DEBUG	SyncEngine initialized: addons
+1774350856193	Sync.AddonsReconciler	DEBUG	No data seen in loaded file: addonsreconciler
+1774350856194	Sync.Engine.Passwords	DEBUG	Engine constructed
+1774350856233	Sync.Engine.Passwords	DEBUG	SyncEngine initialized: passwords
+1774350856234	Sync.Engine.Prefs	DEBUG	Engine constructed
+1774350856238	Sync.Engine.Prefs	DEBUG	SyncEngine initialized: prefs
+1774350856239	Sync.Engine.Bookmarks	DEBUG	Engine constructed
+1774350856242	Sync.Engine.Bookmarks	DEBUG	SyncEngine initialized: bookmarks
+1774350856244	Sync.Engine.Forms	DEBUG	Engine constructed
+1774350856255	Sync.Engine.Forms	DEBUG	SyncEngine initialized: forms
+1774350856256	Sync.Engine.History	DEBUG	Engine constructed
+1774350856256	Sync.Engine.History	DEBUG	SyncEngine initialized: history
+1774350856258	Sync.Engine.Tabs	DEBUG	Engine constructed
+1774350856258	Sync.Engine.Tabs	DEBUG	SyncEngine initialized: tabs
+1774350856275	Sync.Engine.Tabs	INFO	Got a bridged engine!
+1774350856276	Sync.Engine.Addresses	DEBUG	Engine constructed
+1774350856276	Sync.Engine.Addresses	DEBUG	SyncEngine initialized: addresses
+1774350856276	Sync.Engine.CreditCards	DEBUG	Engine constructed
+1774350856277	Sync.Engine.CreditCards	DEBUG	SyncEngine initialized: creditcards
+1774350856277	Sync.Engine.Extension-Storage	DEBUG	Engine constructed
+1774350856277	Sync.Engine.Extension-Storage	DEBUG	SyncEngine initialized: extension-storage
+1774350856295	Sync.Engine.Tabs	DEBUG	webext storage db: opening database
+1774350856295	Sync.Engine.Tabs	DEBUG	webext storage db: checking if initialization is necessary
+1774350856295	Sync.Engine.Tabs	DEBUG	webext storage db: preparing
+1774350856322	Sync.Engine.Tabs	DEBUG	webext storage db: initializing new database
+1774350856322	Sync.Engine.Extension-Storage	DEBUG	Creating schema
+1774350856322	Sync.Engine.Tabs	DEBUG	webext storage db: finishing writable database open
+1774350856331	Sync.Engine.Tabs	DEBUG	webext storage db: database open successful
+1774350856331	Sync.Engine.Extension-Storage	INFO	Got a bridged engine!
+1774350856332	Sync.Service	INFO	Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0
+1774350856332	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1774350856332	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774350856332	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774350911456	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1774350911456	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774350911456	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774350911456	Sync.RemoteTabs	INFO	Sync client is not configured, so not attempting a tab sync
+1774350911695	FirefoxAccounts	INFO	fetching updated device list
+1774350911697	FirefoxAccounts	ERROR	FxA rejecting with error NO_ACCOUNT, details: undefined
+1774350928646	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1774350928646	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774350928646	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774350928646	Sync.RemoteTabs	INFO	Sync client is not configured, so not attempting a tab sync
+1774352437316	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1774352437316	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774352437316	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774352437316	Sync.RemoteTabs	INFO	Sync client is not configured, so not attempting a tab sync
+1774352437316	Sync.RemoteTabs	INFO	Generating tab list with filter
+1774352437367	Sync.Engine.Tabs	DEBUG	tabs storage db: opening database
+1774352437368	Sync.Engine.Tabs	INFO	tabs storage db: database doesn't exist, but we weren't requested to create it
+1774352437369	Sync.Engine.Tabs	INFO	tabs storage could not open an existing database and hasn't been asked to create one
+1774352437370	Sync.RemoteTabs	INFO	Final tab list has 0 clients with 0 tabs.
+1774352449699	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1774352449699	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774352449699	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774352449699	Sync.RemoteTabs	INFO	Sync client is not configured, so not attempting a tab sync
+1774352449699	Sync.RemoteTabs	INFO	Generating tab list with filter
+1774352449713	Sync.Engine.Tabs	DEBUG	tabs storage db: opening database
+1774352449713	Sync.Engine.Tabs	INFO	tabs storage db: database doesn't exist, but we weren't requested to create it
+1774352449713	Sync.Engine.Tabs	INFO	tabs storage could not open an existing database and hasn't been asked to create one
+1774352449713	Sync.RemoteTabs	INFO	Final tab list has 0 clients with 0 tabs.
+1774352654503	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1774352654504	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774352654504	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1774352654504	Sync.RemoteTabs	INFO	Sync client is not configured, so not attempting a tab sync
+1774352654504	Sync.RemoteTabs	INFO	Generating tab list with filter
+1774352654525	Sync.Engine.Tabs	DEBUG	tabs storage db: opening database
+1774352654525	Sync.Engine.Tabs	INFO	tabs storage db: database doesn't exist, but we weren't requested to create it
+1774352654525	Sync.Engine.Tabs	INFO	tabs storage could not open an existing database and hasn't been asked to create one
+1774352654525	Sync.RemoteTabs	INFO	Final tab list has 0 clients with 0 tabs.
+1774352678685	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1774352678686	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1774352678687	FirefoxAccounts	DEBUG	fxa_status received
+1774352678687	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth_webchannel_v1, pairing=false
+1774352680661	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1774352680661	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1774352680661	FirefoxAccounts	DEBUG	fxa_status received
+1774352680661	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth, pairing=false
+1774352680668	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1774352680668	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1774352680668	FirefoxAccounts	DEBUG	fxa_status received
+1774352680668	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth_webchannel_v1, pairing=false
+1774352684661	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1774352684661	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1774352684661	FirefoxAccounts	DEBUG	fxa_status received
+1774352684661	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth, pairing=false
+1774352711420	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:can_link_account
+1774352711420	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:can_link_account
+1774352711420	FirefoxAccounts	DEBUG	FxAccountsWebChannel response: {"command":"fxaccounts:can_link_account","messageId":"17743527114215","data":{"ok":true}}
+1774352740099	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:login
+1774352740099	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:login
+1774352740124	FirefoxAccounts	DEBUG	Webchannel is logging new a user in.
+1774352740125	FirefoxAccounts	DEBUG	storing info for services sync
+1774352740126	FirefoxAccounts	DEBUG	setSignedInUser - aborting any existing flows
+1774352740126	FirefoxAccounts	DEBUG	removing account data
+1774352740126	FirefoxAccounts	TRACE	starting write of json user data: null
+1774352740141	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1774352740141	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1774352740159	FirefoxAccounts	TRACE	finished write of json user data - took: 33
+1774352740159	FirefoxAccounts	TRACE	storage set finished clearing account data
+1774352740159	FirefoxAccounts	DEBUG	account data reset
+1774352740159	FirefoxAccounts	TRACE	StorageManager finalizing
+1774352740159	FirefoxAccounts	TRACE	StorageManager finalized
+1774352740159	FirefoxAccounts	TRACE	initializing new storage manager
+1774352740159	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","requestedServices"]
+1774352740159	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","requestedServices"]
+1774352740179	FirefoxAccounts	TRACE	finished write of json user data - took: 20
+1774352740180	FirefoxAccounts	DEBUG	writing secure storage: []
+1774352740180	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1774352740188	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1774352740188	FirefoxAccounts	TRACE	initializing of new storage manager done
+1774352740188	FirefoxAccounts	DEBUG	Notifying observers of fxaccounts:onlogin
+1774352740188	Sync.SyncAuthManager	DEBUG	observed fxaccounts:onlogin
+1774352740188	Sync.SyncAuthManager	INFO	Sync is not configured, so ignoring the notification
+1774352740194	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Initialized
+1774352740197	FirefoxAccounts	DEBUG	FxAccountsPush loading service
+1774352740197	FirefoxAccounts	DEBUG	FxAccountsPush initialized
+1774352740197	FirefoxAccounts	TRACE	FxAccountsPush registerPushEndpoint
+1774352740197	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1774352740197	FirefoxAccounts	DEBUG	getOAuthToken enter
+1774352740197	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1774352740197	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1774352740204	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1774352740204	FirefoxAccounts	DEBUG	getOAuthToken enter
+1774352740204	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1774352740204	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1774352740517	FirefoxAccounts	DEBUG	FxAccountsPush got subscription
+1774352740520	FirefoxAccounts	TRACE	Command queue observer created
+1774352740520	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1774352740520	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1774352740520	FirefoxAccounts	INFO	Can't get keys; user is not verified
+1774352740520	FirefoxAccounts	INFO	Can't fetch keys, so unable to determine command keys
+1774352740521	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1774352740521	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1774352740521	FirefoxAccounts	INFO	Can't get keys; user is not verified
+1774352740521	FirefoxAccounts	INFO	Can't fetch keys, so unable to determine command keys
+1774352740521	FirefoxAccounts	INFO	registering with available commands: []
+1774352740521	FirefoxAccounts	DEBUG	registering new device details
+1774352740542	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/account/device
+1774352740542	Services.Common.RESTRequest	DEBUG	POST Length: 444
+1774352740956	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/account/device 200
+1774352740956	Hawk	DEBUG	(Response) /account/device: code: 200 - Status text: 
+1774352740956	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -956
+1774352740980	FirefoxAccounts	DEBUG	_updateAccountData with items: ["device"]
+1774352740980	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","requestedServices","device"]
+1774352740980	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","requestedServices","device"]
+1774352740981	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1774352740981	FirefoxAccounts	DEBUG	Webchannel finished logging a user in.
+1774352740981	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1774352740981	FirefoxAccounts	DEBUG	fxa_status received
+1774352740982	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth_webchannel_v1, pairing=false
+1774352740982	FirefoxAccounts	INFO	Can't get keys; user is not verified
+1774352740982	FirefoxAccounts	INFO	Can't fetch keys, so unable to determine command keys
+1774352740982	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1774352740982	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1774352740982	FirefoxAccounts	INFO	Can't get keys; user is not verified
+1774352740982	FirefoxAccounts	INFO	Can't fetch keys, so unable to determine command keys
+1774352740985	FirefoxAccounts	TRACE	finished write of json user data - took: 5
+1774352740985	FirefoxAccounts	DEBUG	writing secure storage: []
+1774352740985	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1774352740993	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1774352768915	FirefoxAccounts	TRACE	observed topic=push-message, data=chrome://fxa-device-update, subject=[xpconnect wrapped nsISupports]
+1774352768915	FirefoxAccounts	TRACE	FxAccountsPushService _onPushMessage
+1774352768915	FirefoxAccounts	DEBUG	empty push message, but oauth doesn't require checking account status - ignoring
+1774352778758	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:oauth_login
+1774352778758	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:oauth_login
+1774352778758	FirefoxAccounts	DEBUG	Webchannel is completing the oauth flow
+1774352778776	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/oauth/token
+1774352778776	Services.Common.RESTRequest	DEBUG	POST Length: 202
+1774352779496	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/oauth/token 200
+1774352779496	Hawk	DEBUG	(Response) /oauth/token: code: 200 - Status text: 
+1774352779496	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -496
+1774352779546	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/oauth/destroy
+1774352779546	Services.Common.RESTRequest	DEBUG	POST Length: 107
+1774352780822	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/oauth/destroy 200
+1774352780823	Hawk	DEBUG	(Response) /oauth/destroy: code: 200 - Status text: 
+1774352780823	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -1823
+1774352780823	FirefoxAccounts	DEBUG	_updateAccountData with items: ["scopedKeys"]
+1774352780823	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","requestedServices","device"]
+1774352780823	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","requestedServices","device"]
+1774352780823	FirefoxAccounts	DEBUG	services requested are sync
+1774352780823	FirefoxAccounts	DEBUG	Received offered engines: ["bookmarks","history","passwords","addons","tabs","prefs","addresses","creditcards"]
+1774352780823	FirefoxAccounts	DEBUG	Enabling optional engine 'addresses'
+1774352780824	FirefoxAccounts	DEBUG	Enabling optional engine 'creditcards'
+1774352780824	FirefoxAccounts	DEBUG	Received declined engines: []
+1774352780824	FirefoxAccounts	DEBUG	Webchannel is enabling sync
+1774352780825	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1774352780825	FirefoxAccounts	DEBUG	getOAuthToken enter
+1774352780825	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1774352780825	Sync.Service	INFO	Configuring sync with current FxA user
+1774352780826	Sync.SyncAuthManager	DEBUG	observed weave:connected
+1774352780826	Sync.SyncAuthManager	INFO	Sync has been connected to a logged in user
+1774352780826	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1774352780826	FirefoxAccounts	DEBUG	updateUserAccountData called with fields: ["uid","requestedServices"]
+1774352780826	FirefoxAccounts	DEBUG	_updateAccountData with items: ["requestedServices"]
+1774352780826	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1774352780826	FirefoxAccounts	DEBUG	getOAuthToken enter
+1774352780827	Sync.SyncAuthManager	INFO	The user is not verified
+1774352780827	FirefoxAccounts	DEBUG	_updateAccountData with items: ["verified"]
+1774352780827	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1774352780842	FirefoxAccounts	DEBUG	Notifying observers of fxaccounts:onverified
+1774352781252	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1774352781252	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1774352781253	Sync.SyncAuthManager	DEBUG	observed fxaccounts:onverified
+1774352781253	Sync.SyncAuthManager	INFO	The user became verified
+1774352781253	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => success.login
+1774352781253	Sync.Status	DEBUG	Status.service: service.client_not_configured => success.status_ok
+1774352781253	Sync.SyncAuthManager	INFO	Doing initial sync actions
+1774352781257	Sync.AddonsReconciler	INFO	Registering as Add-on Manager listener.
+1774352781257	Sync.AddonsReconciler	DEBUG	Adding change listener.
+1774352781257	Sync.Engine.History.Tracker	INFO	Adding Places observer.
+1774352781262	Sync.Service	DEBUG	User-Agent: Firefox/147.0.3 (Linux x86_64) FxSync/1.149.0.20260204004611.desktop
+1774352781262	Sync.Service	INFO	Starting sync at 2026-03-24 17:16:21 in browser session GO3zmSq0g4py
+1774352781263	Sync.Service	DEBUG	In sync: should login.
+1774352781263	Sync.Service	INFO	User logged in successfully - verifying login.
+1774352781266	FirefoxAccounts	DEBUG	Webchannel completed oauth flows
+1774352781268	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1774352781277	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1774352781277	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1774352781277	FirefoxAccounts	DEBUG	getOAuthToken enter
+1774352781277	Sync.SyncAuthManager	DEBUG	unlockAndVerifyAuthState already has (or can fetch) sync keys
+1774352781278	Sync.Status	DEBUG	Status.login: success.login => success.status_ok
+1774352781278	Sync.Status	DEBUG	Status.service: success.status_ok => error.login.failed
+1774352781278	Sync.Service	DEBUG	Fetching unlocked auth state returned success.status_ok
+1774352781278	FirefoxAccounts	INFO	Could not find command keys, generating them
+1774352781282	FirefoxAccounts	INFO	fetching updated device list
+1774352781286	FirefoxAccounts	INFO	Already fetching device list, return existing promise
+1774352781287	Sync.RemoteTabs	INFO	Generating tab list with filter
+1774352781291	Sync.SyncAuthManager	INFO	Getting sync key
+1774352781294	FirefoxAccounts	DEBUG	getOAuthToken enter
+1774352781368	Sync.Engine.Tabs	DEBUG	tabs storage db: opening database
+1774352781368	Sync.Engine.Tabs	INFO	tabs storage db: database doesn't exist, but we weren't requested to create it
+1774352781369	Sync.Engine.Tabs	INFO	tabs storage could not open an existing database and hasn't been asked to create one
+1774352781369	Sync.RemoteTabs	INFO	Final tab list has 0 clients with 0 tabs.
+1774352781369	FirefoxAccounts	INFO	Already fetching device list, return existing promise
+1774352781375	FirefoxAccounts	TRACE	finished write of json user data - took: 552
+1774352781375	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1774352781375	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1774352781393	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1774352781393	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device"]
+1774352781393	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device"]
+1774352781395	FirefoxAccounts	TRACE	writing to sendTabKeys for command https://identity.mozilla.com/cmd/open-uri
+1774352781395	FirefoxAccounts	DEBUG	_updateAccountData with items: ["device"]
+1774352781396	Sync.BulkKeyBundle	INFO	BulkKeyBundle being created for undefined
+1774352781397	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/attached_clients
+1774352781404	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/attached_clients
+1774352781404	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=1772538381291
+1774352781408	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/oauth/token
+1774352781408	Services.Common.RESTRequest	DEBUG	POST Length: 81
+1774352781414	FirefoxAccounts	TRACE	finished write of json user data - took: 21
+1774352781414	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1774352781414	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1774352781416	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1774352781416	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device"]
+1774352781416	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device"]
+1774352781418	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/oauth/token
+1774352781418	Services.Common.RESTRequest	DEBUG	POST Length: 127
+1774352781418	FirefoxAccounts	DEBUG	_updateAccountData with items: ["encryptedSendTabKeys"]
+1774352781418	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1774352781418	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1774352781418	FirefoxAccounts	INFO	Could not find command keys, generating them
+1774352781429	FirefoxAccounts	TRACE	finished write of json user data - took: 13
+1774352781429	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1774352781429	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1774352781430	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1774352781430	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys"]
+1774352781430	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys"]
+1774352781431	FirefoxAccounts	TRACE	writing to closeTabKeys for command https://identity.mozilla.com/cmd/close-uri/v1
+1774352781431	FirefoxAccounts	DEBUG	_updateAccountData with items: ["device"]
+1774352781431	Sync.BulkKeyBundle	INFO	BulkKeyBundle being created for undefined
+1774352781433	FirefoxAccounts	DEBUG	_updateAccountData with items: ["encryptedCloseTabKeys"]
+1774352781434	FirefoxAccounts	TRACE	FxAccountsPush registerPushEndpoint
+1774352781438	FirefoxAccounts	TRACE	finished write of json user data - took: 8
+1774352781438	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1774352781438	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1774352781439	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1774352781439	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1774352781439	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1774352781442	FirefoxAccounts	DEBUG	FxAccountsPush got subscription
+1774352781443	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1774352781443	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1774352781443	FirefoxAccounts	INFO	registering with available commands: ["https://identity.mozilla.com/cmd/close-uri/v1","https://identity.mozilla.com/cmd/open-uri"]
+1774352781443	FirefoxAccounts	DEBUG	updating existing device details
+1774352781443	FirefoxAccounts	TRACE	finished write of json user data - took: 4
+1774352781443	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1774352781443	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1774352781444	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1774352781444	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1774352781444	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1774352781447	FirefoxAccounts	TRACE	finished write of json user data - took: 3
+1774352781447	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1774352781447	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1774352781448	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1774352781448	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1774352781448	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1774352781457	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/account/device
+1774352781457	Services.Common.RESTRequest	DEBUG	POST Length: 1308
+1774352781459	FirefoxAccounts	TRACE	finished write of json user data - took: 11
+1774352781459	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1774352781459	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1774352781460	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1774352781759	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/attached_clients 200
+1774352781760	Hawk	DEBUG	(Response) /account/attached_clients: code: 200 - Status text: 
+1774352781760	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -760
+1774352781761	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/attached_clients 200
+1774352781761	Hawk	DEBUG	(Response) /account/attached_clients: code: 200 - Status text: 
+1774352781761	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -761
+1774352781761	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=1772538381291 200
+1774352781761	Hawk	DEBUG	(Response) /account/devices?filterIdleDevicesTimestamp=1772538381291: code: 200 - Status text: 
+1774352781761	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -761
+1774352781761	FirefoxAccounts	INFO	Got new device list: e25c2e09d20acdadf8cfd916cd384c1f
+1774352781779	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1774352781779	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1774352781779	FirefoxAccounts	WARN	Our commands need to be updated on the server
+1774352781779	FirefoxAccounts	TRACE	FxAccountsPush registerPushEndpoint
+1774352781782	FirefoxAccounts	DEBUG	FxAccountsPush got subscription
+1774352781782	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1774352781782	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1774352781782	FirefoxAccounts	INFO	registering with available commands: ["https://identity.mozilla.com/cmd/close-uri/v1","https://identity.mozilla.com/cmd/open-uri"]
+1774352781782	FirefoxAccounts	DEBUG	updating existing device details
+1774352781785	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/account/device
+1774352781785	Services.Common.RESTRequest	DEBUG	POST Length: 1308
+1774352782752	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/oauth/token 200
+1774352782752	Hawk	DEBUG	(Response) /oauth/token: code: 200 - Status text: 
+1774352782753	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -1753
+1774352782753	FirefoxAccounts	DEBUG	_updateAccountData with items: ["oauthTokens"]
+1774352782753	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys","encryptedCloseTabKeys","oauthTokens"]
+1774352782753	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys","encryptedCloseTabKeys","oauthTokens"]
+1774352782767	Sync.SyncAuthManager	INFO	Getting a sync token from: https://token.services.mozilla.com/1.0/sync/1.5
+1774352782767	Sync.SyncAuthManager	DEBUG	Getting a token using OAuth
+1774352782767	Services.Common.TokenServerClient	DEBUG	Beginning OAuth token exchange: https://token.services.mozilla.com/1.0/sync/1.5
+1774352782767	Services.Common.RESTRequest	DEBUG	GET request to https://token.services.mozilla.com/1.0/sync/1.5
+1774352782790	FirefoxAccounts	TRACE	finished write of json user data - took: 37
+1774352782790	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1774352782791	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1774352782793	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1774352799954	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:sync_preferences
+1774352799955	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:sync_preferences
+1774352800024	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1774352800416	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1774352800418	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1774352803121	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1774352805988	FirefoxAccounts	INFO	Already fetching device list, return existing promise
+1774352805990	Sync.Status	DEBUG	Status.service: error.login.failed => success.status_ok
+1774352805990	Sync.RemoteTabs	INFO	Doing a tab sync.
+1774352805990	Sync.Service	DEBUG	User-Agent: Firefox/147.0.3 (Linux x86_64) FxSync/1.149.0.20260204004611.desktop
+1774352805990	Sync.Service	INFO	Starting sync at 2026-03-24 17:16:45 in browser session GO3zmSq0g4py
+1774352805991	Sync.Service	DEBUG	In sync: should login.
+1774352805991	Sync.RemoteTabs	INFO	Generating tab list with filter
+1774352805991	Sync.Service	DEBUG	Exception calling WrappedLock: LockException: Could not acquire lock. Label: "service.js: login".(resource://services-sync/util.sys.mjs:43:5) JS Stack trace: LockException@util.sys.mjs:43:5
+throwLockException@util.sys.mjs:127:11
+WrappedLock@util.sys.mjs:141:15
+WrappedCatch@util.sys.mjs:112:27
+login@service.sys.mjs:1071:66
+sync/<@service.sys.mjs:1358:26
+WrappedCatch@util.sys.mjs:112:27
+sync@service.sys.mjs:1366:7
+1774352805991	Sync.Service	INFO	Cannot start sync: already syncing?
+1774352805991	Sync.Service	DEBUG	Not syncing: login returned false.
+1774352806028	Sync.Engine.Tabs	DEBUG	tabs storage db: opening database
+1774352806029	Sync.Engine.Tabs	INFO	tabs storage db: database doesn't exist, but we weren't requested to create it
+1774352806029	Sync.Engine.Tabs	INFO	tabs storage could not open an existing database and hasn't been asked to create one
+1774352806029	Sync.RemoteTabs	INFO	Final tab list has 0 clients with 0 tabs.
+1774352811760	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write - bumping score
+1774352811780	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1774352822834	Services.Common.RESTRequest	DEBUG	GET https://token.services.mozilla.com/1.0/sync/1.5 failed: 2152398878 - NS_ERROR_UNKNOWN_HOST
+1774352822834	Sync.SyncAuthManager	ERROR	Non-authentication error in _fetchTokenForUser: TokenServerClientNetworkError({"error":{}})(resource://services-common/tokenserverclient.sys.mjs:28:36) JS Stack trace: TokenServerClientNetworkError@tokenserverclient.sys.mjs:51:16
+_tokenServerExchangeRequest@tokenserverclient.sys.mjs:235:13
+1774352822834	Sync.Status	DEBUG	Status.login: success.status_ok => error.login.reason.network
+1774352822835	Sync.Status	DEBUG	Status.service: success.status_ok => error.login.failed
+1774352822835	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1774352822835	Sync.SyncAuthManager	INFO	Failed to fetch the cluster URL: TokenServerClientNetworkError({"error":{}})(resource://services-common/tokenserverclient.sys.mjs:28:36) JS Stack trace: TokenServerClientNetworkError@tokenserverclient.sys.mjs:51:16
+_tokenServerExchangeRequest@tokenserverclient.sys.mjs:235:13
+1774352822835	Sync.Service	DEBUG	verifyLogin failed: TokenServerClientNetworkError({"error":{}})(resource://services-common/tokenserverclient.sys.mjs:28:36) JS Stack trace: TokenServerClientNetworkError@tokenserverclient.sys.mjs:51:16
+_tokenServerExchangeRequest@tokenserverclient.sys.mjs:235:13
+1774352822835	Sync.Status	DEBUG	Status.login: error.login.reason.network => error.login.reason.network
+1774352822835	Sync.Status	DEBUG	Status.service: error.login.failed => error.login.failed
+1774352822836	Sync.ErrorHandler	ERROR	Sync encountered a login error
+1774352822836	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1774352822836	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=schedule)
+1774352822837	Sync.Service	DEBUG	Exception calling WrappedLock: Error: Login failed: error.login.reason.network(resource://services-sync/service.sys.mjs:1060:15) JS Stack trace: onNotify@service.sys.mjs:1060:15
+1774352822837	Sync.Service	DEBUG	Not syncing: login returned false.
+1774352822837	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1

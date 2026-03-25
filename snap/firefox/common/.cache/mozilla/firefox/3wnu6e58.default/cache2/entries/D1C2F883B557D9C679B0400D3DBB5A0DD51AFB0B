@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+ 
+
+<html>
+  <meta http-equiv="Content-Security-Policy" content = "script-src 'nonce-f24c7f54d790562a321c8fdd5bfecdf4'; upgrade-insecure-requests">
+  <meta http-equiv="Cache-Control" content ="no-cache,  no-store">
+  <meta http-equiv="Pragma" content="no-cache">
+  
+  <head>
+    <style>
+	* {
+		margin: 0;
+		padding: 0;
+	}
+
+	body {
+		background-color: #f2f3f3;
+	}
+
+	body.color-theme-dark {
+		background-color: #16191f;
+	}
+
+	.color-theme-dark .spinner__circle:after {
+		border-top-color: #fff;
+		border-left-color: #fff;
+	}
+
+	body.color-theme-light {
+		background-color: #f2f3f3;
+	}
+
+	@media (prefers-color-scheme: light) {
+		body.color-theme-default {
+			background-color: #f2f3f3;
+		}
+	}
+
+	@media (prefers-color-scheme: dark) {
+		body.color-theme-default {
+			background-color: #16191f;
+		}
+
+		.color-theme-default .spinner__circle:after {
+			border-top-color: #fff;
+			border-left-color: #fff;
+		}
+	}
+
+	main {
+		margin: 32px auto;
+		text-align: center;
+	}
+
+	@keyframes spinner-rotator {
+		0% {
+			transform: rotate(0deg);
+		}
+
+		100% {
+			transform: rotate(360deg);
+		}
+	}
+
+	@keyframes spinner-line-left {
+		0% {
+			transform: rotate(0deg);
+		}
+
+		50% {
+			transform: rotate(120deg);
+		}
+
+		100% {
+			transform: rotate(0deg);
+		}
+	}
+
+	@keyframes spinner-line-right {
+		0% {
+			transform: rotate(90deg);
+		}
+
+		50% {
+			transform: rotate(-30deg);
+		}
+
+		100% {
+			transform: rotate(90deg);
+		}
+	}
+
+	.spinner,
+	.spinner *,
+	.spinner *:after {
+		box-sizing: border-box;
+	}
+
+	.spinner {
+		display: inline-block;
+		animation: spinner-rotator 0.7s linear infinite;
+	}
+
+	.spinner--large {
+		width: 48px;
+		height: 48px;
+		padding: 4px;
+		margin: 4px;
+	}
+
+	.spinner__circle {
+		float: left;
+		width: 50%;
+		height: 100%;
+		overflow: hidden;
+		position: relative;
+	}
+
+	.spinner__circle:after {
+		position: absolute;
+		top: 0;
+		left: 0;
+		height: 100%;
+		width: 200%;
+		content: "";
+		border-radius: 50%;
+		border: 2px solid;
+		border-right-color: transparent;
+		border-bottom-color: transparent;
+		animation: 1.5s ease-in-out infinite;
+	}
+
+	.spinner__circle--left:after {
+		left: 0;
+		animation-name: spinner-line-left;
+	}
+
+	.spinner__circle--right:after {
+		left: -100%;
+		animation-name: spinner-line-right;
+	}
+
+	.aws-logo {
+		display: block;
+		width: 33px;
+		height: 19px;
+		position: relative;
+	}
+
+	.aws-logo-wrapper {
+		position: relative;
+		padding: 9px 17px;
+	}
+
+	.aws-logo__letters {
+		fill: #ffffff;
+	}
+
+	.aws-logo__smile {
+		fill: #ffffff;
+		fill-rule: evenodd;
+	}
+
+	.skeleton-nav {
+		display: flex;
+		align-items: center;
+		height: 40px;
+		background-color: #161d26;
+		border-bottom: 1px solid rgb(84, 91, 100);
+	}
+</style>
+  </head>
+
+
+  <body class="color-theme-light">
+    <div id="app">
+	<div class="skeleton-nav">
+		<div class="aws-logo-wrapper">
+			<svg xmlns="http://www.w3.org/2000/svg" version="2.0" focusable="false" aria-hidden="true" class="aws-logo"
+				viewBox="0 0 29 17">
+				<path class="aws-logo__letters"
+					d="M8.38 6.17a2.6 2.6 0 00.11.83c.08.232.18.456.3.67a.4.4 0 01.07.21.36.36 0 01-.18.28l-.59.39a.43.43 0 01-.24.08.38.38 0 01-.28-.13 2.38 2.38 0 01-.34-.43c-.09-.16-.18-.34-.28-.55a3.44 3.44 0 01-2.74 1.29 2.54 2.54 0 01-1.86-.67 2.36 2.36 0 01-.68-1.79 2.43 2.43 0 01.84-1.92 3.43 3.43 0 012.29-.72 6.75 6.75 0 011 .07c.35.05.7.12 1.07.2V3.3a2.06 2.06 0 00-.44-1.49 2.12 2.12 0 00-1.52-.43 4.4 4.4 0 00-1 .12 6.85 6.85 0 00-1 .32l-.33.12h-.14c-.14 0-.2-.1-.2-.29v-.46A.62.62 0 012.3.87a.78.78 0 01.27-.2A6 6 0 013.74.25 5.7 5.7 0 015.19.07a3.37 3.37 0 012.44.76 3 3 0 01.77 2.29l-.02 3.05zM4.6 7.59a3 3 0 001-.17 2 2 0 00.88-.6 1.36 1.36 0 00.32-.59 3.18 3.18 0 00.09-.81V5A7.52 7.52 0 006 4.87h-.88a2.13 2.13 0 00-1.38.37 1.3 1.3 0 00-.46 1.08 1.3 1.3 0 00.34 1c.278.216.63.313.98.27zm7.49 1a.56.56 0 01-.36-.09.73.73 0 01-.2-.37L9.35.93a1.39 1.39 0 01-.08-.38c0-.15.07-.23.22-.23h.92a.56.56 0 01.36.09.74.74 0 01.19.37L12.53 7 14 .79a.61.61 0 01.18-.37.59.59 0 01.37-.09h.75a.62.62 0 01.38.09.74.74 0 01.18.37L17.31 7 18.92.76a.74.74 0 01.19-.37.56.56 0 01.36-.09h.87a.21.21 0 01.23.23 1 1 0 010 .15s0 .13-.06.23l-2.26 7.2a.74.74 0 01-.19.37.6.6 0 01-.36.09h-.8a.53.53 0 01-.37-.1.64.64 0 01-.18-.37l-1.45-6-1.44 6a.64.64 0 01-.18.37.55.55 0 01-.37.1l-.82.02zm12 .24a6.29 6.29 0 01-1.44-.16 4.21 4.21 0 01-1.07-.37.69.69 0 01-.29-.26.66.66 0 01-.06-.27V7.3c0-.19.07-.29.21-.29a.57.57 0 01.18 0l.23.1c.32.143.656.25 1 .32.365.08.737.12 1.11.12a2.47 2.47 0 001.36-.31 1 1 0 00.48-.88.88.88 0 00-.25-.65 2.29 2.29 0 00-.94-.49l-1.35-.43a2.83 2.83 0 01-1.49-.94 2.24 2.24 0 01-.47-1.36 2 2 0 01.25-1c.167-.3.395-.563.67-.77a3 3 0 011-.48A4.1 4.1 0 0124.4.08a4.4 4.4 0 01.62 0l.61.1.53.15.39.16c.105.062.2.14.28.23a.57.57 0 01.08.31v.44c0 .2-.07.3-.21.3a.92.92 0 01-.36-.12 4.35 4.35 0 00-1.8-.36 2.51 2.51 0 00-1.24.26.92.92 0 00-.44.84c0 .249.1.488.28.66.295.236.635.41 1 .51l1.32.42a2.88 2.88 0 011.44.9 2.1 2.1 0 01.43 1.31 2.38 2.38 0 01-.24 1.08 2.34 2.34 0 01-.68.82 3 3 0 01-1 .53 4.59 4.59 0 01-1.35.22l.03-.01z">
+				</path>
+				<path class="aws-logo__smile"
+					d="M25.82 13.43a20.07 20.07 0 01-11.35 3.47A20.54 20.54 0 01.61 11.62c-.29-.26 0-.62.32-.42a27.81 27.81 0 0013.86 3.68 27.54 27.54 0 0010.58-2.16c.52-.22.96.34.45.71z">
+				</path>
+				<path class="aws-logo__smile"
+					d="M27.1 12c-.4-.51-2.6-.24-3.59-.12-.3 0-.34-.23-.07-.42 1.75-1.23 4.63-.88 5-.46.37.42-.09 3.3-1.74 4.68-.25.21-.49.09-.38-.18.34-.95 1.17-3.02.78-3.5z">
+				</path>
+			</svg>
+		</div>
+	</div>
+	<main>
+		<div class="spinner spinner--large">
+			<div class="spinner__circle spinner__circle--left"></div>
+			<div class="spinner__circle spinner__circle--right"></div>
+		</div>
+	</main>
+</div>
+
+   <script type="text/javascript" nonce="f24c7f54d790562a321c8fdd5bfecdf4">
+
+      
+
+      var RegionFinder = (function()
+      {
+          function RegionFinder( location ) {
+              this.location = location;
+          }
+
+          
+          RegionFinder.prototype = {
+
+              
+              getURLWithRegion: function() {
+                  
+                  var isDynamicDefaultRegion = ifPathContains(this.location.pathname, "region/dynamic-default-region");
+
+                  var queryArgs = removeURLParameter(this.location.search, "region");
+                  queryArgs = removeURLParameter(queryArgs, "skipRegion");
+
+                  var hashArgs = this.location.href.split("#")[1] || "";
+                  if (hashArgs) {
+                      hashArgs = "#" + hashArgs;
+                  }
+
+                  var region = this._getCurrentRegion();
+                  var newArgs = "region=" + region;
+                  if (_shouldAuth()) {
+                      newArgs = "needs_auth=true";
+                      region = "nil";
+                  }
+
+                  if (_getGlobalConsoleFromAttributes() == "true"){
+                      newArgs += "&globalnoop=true";
+                  }
+
+                  if (queryArgs &&
+                      queryArgs != "?") {
+                      queryArgs += "&" + newArgs;
+                  } else {
+                      queryArgs = "?" + newArgs;
+                  }
+
+                  
+
+                  if (!region) {
+                      
+                      var contactUs = "https://portal.aws.amazon.com/gp/aws/html-forms-controller/contactus/aws-report-issue1";
+
+                      alert("How embarrassing! There is something wrong with this URL, please contact AWS at " + contactUs);
+                  }
+
+                  var pathname = isDynamicDefaultRegion ?  "/console/home" : this.location.pathname;
+
+                  return this.location.protocol + "//" + _getRedirectHostFromAttributes() +
+                      pathname + queryArgs + hashArgs;
+              },
+
+              
+              _getCurrentRegion: function() {
+
+                  return _getRegionFromHash( this.location ) ||
+                         _getRegionFromAttributes();
+              }
+          };
+
+          
+
+          function ifPathContains(url, parameter) {
+              return (url.indexOf(parameter) != -1);
+          }
+
+          
+          function removeURLParameter(url, parameter) {
+              var urlparts= url.split('?');
+              if (urlparts.length>=2) {
+                  var prefix= encodeURIComponent(parameter);
+                  var pars= urlparts[1].split(/[&;]/g);
+                  //reverse iteration as may be destructive
+                  for (var i= pars.length; i-- > 0;) {
+                      if (pars[i].lastIndexOf(prefix, 0) !== -1) {
+                          pars.splice(i, 1);
+                      }
+                  }
+                  url= urlparts[0]+'?'+pars.join('&');
+                  return url;
+              } else {
+                  return url;
+              }
+          }
+
+          
+          function _getRegionFromAttributes() {
+              return "eu\-north\-1";
+          };
+
+          function _shouldAuth() {
+              return "";
+          };
+
+          function _getRedirectHostFromAttributes() {
+            return "eu\-north\-1.console.aws.amazon.com";
+          }
+
+          function _getGlobalConsoleFromAttributes() {
+            return "false";
+          }
+
+          
+          function _getRegionFromHash( location ) {
+              
+              var hashArgs = "#" + (location.href.split("#")[1] || "");
+
+              
+              var hashRegionArg = "";
+
+              
+              var match = hashArgs.match("region=([a-zA-Z0-9-]+)");
+              if (match && match.length > 1 && match[1]) {
+                  hashRegionArg = match[1];
+              }
+              return hashRegionArg;
+          }
+
+          return RegionFinder;
+      })();
+
+
+      var regionFinder = new RegionFinder( window.location );
+
+      window.location.href = regionFinder.getURLWithRegion();
+    </script>
+  </body>
+</html>
+FööÊ*      iÂzÚiÂzÚIN™riÂzÚ   T    O^partitionKey=%28https%2Camazon.com%29,:https://console.aws.amazon.com/console/home necko:classified 1 peer-ip-address 166.117.98.246 peer-port 443 strongly-framed 1 security-info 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 request-method GET response-head HTTP/2 200 
+date: Tue, 24 Mar 2026 11:51:54 GMT
+content-type: text/html;charset=ISO-8859-1
+server: Server
+x-amzn-server: defaultregion
+strict-transport-security: max-age=47304000; includeSubDomains; preload
+X-Firefox-Spdy: h2
+ original-response-headers date: Tue, 24 Mar 2026 11:51:54 GMT
+content-type: text/html;charset=ISO-8859-1
+server: Server
+x-amzn-server: defaultregion
+set-cookie: aws-creds=; Max-Age=0; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/region; Secure
+set-cookie: aws-creds-code-verifier=; Max-Age=0; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/region; Secure
+set-cookie: aws-consoleInfo=; Max-Age=0; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/region; Secure
+set-cookie: noflush_awsccs_sid=8999f515e576825fd38ad0c6ee1bbf2fb32e3b2399db619a54079c878db97d66; Max-Age=864000; Expires=Fri, 03 Apr 2026 11:51:54 GMT; Domain=amazon.com; Path=/; Secure
+strict-transport-security: max-age=47304000; includeSubDomains; preload
+X-Firefox-Spdy: h2
+ ctid 1 net-response-time-onstart 313 net-response-time-onstop 317   &E

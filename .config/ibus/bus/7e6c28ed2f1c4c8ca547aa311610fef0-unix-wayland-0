@@ -1,0 +1,7 @@
+# This file is created by ibus-daemon, please do not modify it.
+# This file allows processes on the machine to find the
+# ibus session bus with the below address.
+# If the IBUS_ADDRESS environment variable is set, it will
+# be used rather than this file.
+IBUS_ADDRESS=unix:path=/home/sonali/.cache/ibus/dbus-t8lLSCpD,guid=fb2163eaf95138b7d28ca67f69c2718d
+IBUS_DAEMON_PID=1806

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; upgrade-insecure-requests ; connect-src https://support.us-east-1.amazonaws.com https://support.us-west-2.amazonaws.com https://support.eu-west-1.amazonaws.com https://eu-north-1.console.aws.amazon.com/features-proxy/ https://ap-south-1.console.aws.amazon.com/features-proxy/ https://eu-west-3.console.aws.amazon.com/features-proxy/ https://us-east-2.console.aws.amazon.com/features-proxy/ https://eu-west-1.console.aws.amazon.com/features-proxy/ https://eu-central-1.console.aws.amazon.com/features-proxy/ https://sa-east-1.console.aws.amazon.com/features-proxy/ https://us-east-1.console.aws.amazon.com/features-proxy/ https://ap-northeast-2.console.aws.amazon.com/features-proxy/ https://eu-west-2.console.aws.amazon.com/features-proxy/ https://eu-south-1.console.aws.amazon.com/features-proxy/ https://ap-northeast-1.console.aws.amazon.com/features-proxy/ https://us-west-2.console.aws.amazon.com/features-proxy/ https://us-west-1.console.aws.amazon.com/features-proxy/ https://ap-southeast-1.console.aws.amazon.com/features-proxy/ https://ap-southeast-2.console.aws.amazon.com/features-proxy/ https://ca-central-1.console.aws.amazon.com/features-proxy/ https://ap-northeast-3.console.aws.amazon.com/features-proxy/ https://ap-south-2.console.aws.amazon.com/features-proxy/ https://ap-southeast-4.console.aws.amazon.com/features-proxy/ https://eu-south-2.console.aws.amazon.com/features-proxy/ https://eu-central-2.console.aws.amazon.com/features-proxy/ https://resource-explorer-2.eu-north-1.amazonaws.com/Search https://resource-explorer-2.ap-south-1.amazonaws.com/Search https://resource-explorer-2.eu-west-3.amazonaws.com/Search https://resource-explorer-2.us-east-2.amazonaws.com/Search https://resource-explorer-2.eu-west-1.amazonaws.com/Search https://resource-explorer-2.eu-central-1.amazonaws.com/Search https://resource-explorer-2.sa-east-1.amazonaws.com/Search https://resource-explorer-2.us-east-1.amazonaws.com/Search https://resource-explorer-2.ap-northeast-2.amazonaws.com/Search https://resource-explorer-2.eu-west-2.amazonaws.com/Search https://resource-explorer-2.ap-northeast-3.amazonaws.com/Search https://resource-explorer-2.ap-northeast-1.amazonaws.com/Search https://resource-explorer-2.us-west-2.amazonaws.com/Search https://resource-explorer-2.us-west-1.amazonaws.com/Search https://resource-explorer-2.ap-southeast-1.amazonaws.com/Search https://resource-explorer-2.ap-southeast-2.amazonaws.com/Search https://resource-explorer-2.ca-central-1.amazonaws.com/Search https://resource-explorer-2.me-south-1.amazonaws.com/Search https://resource-explorer-2.ap-southeast-3.amazonaws.com/Search https://resource-explorer-2.af-south-1.amazonaws.com/Search https://resource-explorer-2.me-central-1.amazonaws.com/Search https://resource-explorer-2.ap-east-1.amazonaws.com/Search https://resource-explorer-2.ap-south-2.amazonaws.com/Search https://resource-explorer-2.ap-southeast-4.amazonaws.com/Search https://resource-explorer-2.eu-south-1.amazonaws.com/Search https://resource-explorer-2.il-central-1.amazonaws.com/Search https://resource-explorer-2.eu-south-2.amazonaws.com/Search https://resource-explorer-2.eu-central-2.amazonaws.com/Search https://resource-explorer-2.ca-west-1.amazonaws.com/Search https://resource-explorer-2.ap-southeast-5.amazonaws.com/Search https://resource-explorer-2.ap-southeast-7.amazonaws.com/Search https://resource-explorer-2.ap-east-2.amazonaws.com/Search https://resource-explorer-2.mx-central-1.amazonaws.com/Search https://resource-explorer-2.ap-southeast-6.amazonaws.com/Search https://resource-explorer-2.eu-north-1.amazonaws.com/ListIndexes https://resource-explorer-2.ap-south-1.amazonaws.com/ListIndexes https://resource-explorer-2.eu-west-3.amazonaws.com/ListIndexes https://resource-explorer-2.us-east-2.amazonaws.com/ListIndexes https://resource-explorer-2.eu-west-1.amazonaws.com/ListIndexes https://resource-explorer-2.eu-central-1.amazonaws.com/ListIndexes https://resource-explorer-2.sa-east-1.amazonaws.com/ListIndexes https://resource-explorer-2.us-east-1.amazonaws.com/ListIndexes https://resource-explorer-2.ap-northeast-2.amazonaws.com/ListIndexes https://resource-explorer-2.eu-west-2.amazonaws.com/ListIndexes https://resource-explorer-2.ap-northeast-3.amazonaws.com/ListIndexes https://resource-explorer-2.ap-northeast-1.amazonaws.com/ListIndexes https://resource-explorer-2.us-west-2.amazonaws.com/ListIndexes https://resource-explorer-2.us-west-1.amazonaws.com/ListIndexes https://resource-explorer-2.ap-southeast-1.amazonaws.com/ListIndexes https://resource-explorer-2.ap-southeast-2.amazonaws.com/ListIndexes https://resource-explorer-2.ca-central-1.amazonaws.com/ListIndexes https://resource-explorer-2.me-south-1.amazonaws.com/ListIndexes https://resource-explorer-2.ap-southeast-3.amazonaws.com/ListIndexes https://resource-explorer-2.af-south-1.amazonaws.com/ListIndexes https://resource-explorer-2.me-central-1.amazonaws.com/ListIndexes https://resource-explorer-2.ap-east-1.amazonaws.com/ListIndexes https://resource-explorer-2.ap-south-2.amazonaws.com/ListIndexes https://resource-explorer-2.ap-southeast-4.amazonaws.com/ListIndexes https://resource-explorer-2.eu-south-1.amazonaws.com/ListIndexes https://resource-explorer-2.il-central-1.amazonaws.com/ListIndexes https://resource-explorer-2.eu-south-2.amazonaws.com/ListIndexes https://resource-explorer-2.eu-central-2.amazonaws.com/ListIndexes https://resource-explorer-2.ca-west-1.amazonaws.com/ListIndexes https://resource-explorer-2.ap-southeast-5.amazonaws.com/ListIndexes https://resource-explorer-2.ap-southeast-7.amazonaws.com/ListIndexes https://resource-explorer-2.ap-east-2.amazonaws.com/ListIndexes https://resource-explorer-2.mx-central-1.amazonaws.com/ListIndexes https://resource-explorer-2.ap-southeast-6.amazonaws.com/ListIndexes; script-src 'sha384-7ykuczWECFGkDyw7CSCNTusf2DyEma2LCLVW9TaYFwy8/fqRPPeAQtt5hsWAxbUF'">
+  </head>
+  <body>
+    <script>"use strict";
+(() => {
+  // <define:partitionalConsoleRootDomains>
+  var define_partitionalConsoleRootDomains_default = [".aws-dev.amazon.com", ".corp.amazon.com", ".integ.amazon.com", ".proxy.amazon.com", ".aws.amazon.com", ".aws.com"];
+
+  // node_modules/@amzn/aws-console-lotus-data-plane-interface/dist/csp.js
+  var ExternalCspAssetName;
+  (function(ExternalCspAssetName2) {
+    ExternalCspAssetName2["WebWorker"] = "worker.js";
+    ExternalCspAssetName2["IFrame"] = "iFrame.html";
+  })(ExternalCspAssetName || (ExternalCspAssetName = {}));
+  var ErrorType;
+  (function(ErrorType2) {
+    ErrorType2["FailedFetch"] = "FAILED_FETCH";
+    ErrorType2["InvalidRequest"] = "INVALID_REQUEST";
+    ErrorType2["FailedCsp"] = "FAILED_CSP";
+  })(ErrorType || (ErrorType = {}));
+
+  // lib/EventHandler.js
+  var EventHandler = class {
+    partitionalConsoleRootDomains;
+    loadStatus;
+    constructor(partitionalConsoleRootDomains2, loadStatus) {
+      this.partitionalConsoleRootDomains = partitionalConsoleRootDomains2;
+      this.loadStatus = loadStatus;
+    }
+    async handleEvent(event) {
+      if (event.data.isPingCheck === true) {
+        this.handlePingStatusEvent(event);
+      } else {
+        await this.handleFetchEvent(event);
+      }
+    }
+    handlePingStatusEvent(event) {
+      const pingStatusResponse = { status: this.loadStatus };
+      if (!event.ports[0]) {
+        console.warn(`Event does not contain a MessageChannel port, therefore unable to call postMessage with pingStatusResponse: ${this.loadStatus}`);
+        return;
+      }
+      event.ports[0].postMessage(pingStatusResponse);
+    }
+    async handleFetchEvent(fetchEvent) {
+      if (this.loadStatus !== 200) {
+        return this.respondFetchToPage(fetchEvent, {
+          status: this.loadStatus,
+          errorType: ErrorType.FailedCsp
+        });
+      }
+      if (this.partitionalConsoleRootDomains.find((allowedDomainRoot) => {
+        return new URL(fetchEvent.origin).hostname.endsWith(allowedDomainRoot);
+      }) === void 0) {
+        return this.respondFetchToPage(fetchEvent, {
+          error: {
+            name: "InvalidRequestError",
+            message: "Invalid request origin"
+          },
+          errorType: ErrorType.InvalidRequest
+        });
+      }
+      let request;
+      try {
+        request = this.buildRequest(fetchEvent.data);
+      } catch (error) {
+        return this.respondFetchToPage(fetchEvent, {
+          error: {
+            name: error.name,
+            message: error.message
+          },
+          errorType: ErrorType.InvalidRequest
+        });
+      }
+      try {
+        const response = await fetch(request);
+        const fetchReponse = await this.buildResponse(response);
+        return this.respondFetchToPage(fetchEvent, fetchReponse);
+      } catch (error) {
+        return this.respondFetchToPage(fetchEvent, {
+          // Do not directly provide the error object because it cannot be cloned in Firefox and Safari
+          error: {
+            name: error.name,
+            message: error.message
+          },
+          errorType: ErrorType.FailedFetch
+        });
+      }
+    }
+    buildRequest(fetchRequest) {
+      const { endpoint, requestInit } = fetchRequest;
+      if (!endpoint || !requestInit) {
+        throw new Error("Missing endpoint or requestInit from event");
+      }
+      return new Request(endpoint, { ...requestInit });
+    }
+    async buildResponse(response) {
+      const headersRecord = {};
+      response.headers.forEach((value, key) => {
+        headersRecord[key] = value;
+      });
+      const responseInit = {
+        headers: headersRecord,
+        status: response.status,
+        statusText: response.statusText
+      };
+      const responseArrayBuffer = await response.arrayBuffer();
+      return {
+        responseInit,
+        responseArrayBuffer,
+        errorType: null
+      };
+    }
+    respondFetchToPage(event, response) {
+      if (!event.ports[0]) {
+        console.warn(`Event does not contain a MessageChannel port, therefore unable to call postMessage with errorType: ${response.errorType}`);
+        return;
+      }
+      if (response.errorType === null) {
+        event.ports[0].postMessage(response, [response.responseArrayBuffer]);
+      } else {
+        event.ports[0].postMessage(response);
+      }
+    }
+  };
+
+  // lib/HttpIFrameScript.ts
+  var eventHandler = new EventHandler(define_partitionalConsoleRootDomains_default, 200);
+  self.onmessage = (event) => {
+    eventHandler.handleEvent(event);
+  };
+})();
+;</script>
+  </body>
+</html>FèÎß‚      i¬Å8i¬Å9IQ,!i¬àç   õ    O^partitionKey=%28https%2Camazon.com%29,:https://global.console.aws.amazon.com/lotus/csp/@amzn/awsconsole-concierge-search-lotus/2/iFrame.html?versionId=18 peer-ip-address 3.33.150.155 peer-port 443 strongly-framed 1 security-info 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 request-method GET response-head HTTP/2 200 
+date: Tue, 24 Mar 2026 11:52:29 GMT
+content-type: text/html
+content-length: 10571
+server: Server
+apigw-requestid: augTmhsnBcwEP-w=
+cross-origin-opener-policy: same-origin
+x-lotus-region: ap-south-1
+cache-control: public, max-age=3600
+content-security-policy: frame-ancestors https://*.aws-dev.amazon.com https://*.corp.amazon.com https://*.integ.amazon.com https://*.proxy.amazon.com https://*.aws.amazon.com https://*.corp.amazon.com:*
+x-cache: Hit from cloudfront
+via: 1.1 f2ed20ce8c15acb95905bec6b556d148.cloudfront.net (CloudFront)
+x-amz-cf-pop: BOM78-P11
+x-amz-cf-id: 2U1ybaxyglRBCTKg0W78rxyqyllMffv_WAVkU-eNO8UGVVAeHUh8Sw==
+age: 128
+strict-transport-security: max-age=47304000; includeSubDomains; preload
+X-Firefox-Spdy: h2
+ original-response-headers date: Tue, 24 Mar 2026 11:52:29 GMT
+content-type: text/html
+content-length: 10571
+server: Server
+apigw-requestid: augTmhsnBcwEP-w=
+cross-origin-opener-policy: same-origin
+x-lotus-region: ap-south-1
+cache-control: public, max-age=3600
+content-security-policy: frame-ancestors https://*.aws-dev.amazon.com https://*.corp.amazon.com https://*.integ.amazon.com https://*.proxy.amazon.com https://*.aws.amazon.com https://*.corp.amazon.com:*
+x-cache: Hit from cloudfront
+via: 1.1 f2ed20ce8c15acb95905bec6b556d148.cloudfront.net (CloudFront)
+x-amz-cf-pop: BOM78-P11
+x-amz-cf-id: 2U1ybaxyglRBCTKg0W78rxyqyllMffv_WAVkU-eNO8UGVVAeHUh8Sw==
+age: 128
+strict-transport-security: max-age=47304000; includeSubDomains; preload
+X-Firefox-Spdy: h2
+ ctid 1 net-response-time-onstart 47 net-response-time-onstop 213   )K

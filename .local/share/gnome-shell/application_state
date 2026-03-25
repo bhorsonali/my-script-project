@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.Nautilus.desktop" score="41" last-seen="1774431273"/>
+    <application id="org.gnome.Settings.desktop" score="1" last-seen="1774352820"/>
+    <application id="gnome-initial-setup.desktop" score="3" last-seen="1774350769"/>
+    <application id="gnome-network-panel.desktop" score="0" last-seen="0"/>
+    <application id="org.gnome.Terminal.desktop" score="1180" last-seen="1774432761"/>
+    <application id="firefox_firefox.desktop" score="10390" last-seen="1774432815"/>
+    <application id="update-manager.desktop" score="0" last-seen="1774351173"/>
+    <application id="org.gnome.TextEditor.desktop" score="7" last-seen="1774430852"/>
+  </context>
+</application-state>
